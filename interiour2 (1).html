@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern House</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f4f4f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 20px;
+      max-width: 800px;
+      width: 100%;
+      border: 1px solid #ccc;
+      border-radius: 10px;
+      background-color: #fff;
+      padding: 20px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    }
+    .description-container {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .description {
+      font-size: 21px;
+      margin-bottom: 10px;
+      flex-grow: 1;
+    }
+    .details, .price {
+      font-size: 17px;
+      margin-bottom: 10px;
+    }
+    .price {
+      font-weight: bold;
+    }
+    .buy-button {
+      font-size: 20px;
+      background-color: chartreuse;
+      border-radius: 10px;
+      cursor: pointer;
+      padding: 10px 20px;
+      border: none;
+      text-transform: uppercase;
+      font-weight: bold;
+      align-self: center;
+      text-align: center;
+    }
+    .images {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .img-div {
+      flex: 1 1 calc(33.333% - 20px);
+      max-width: calc(33.333% - 20px);
+    }
+    .img1 {
+      width: 100%;
+      height: 250px; /* Set a fixed height for all images */
+      object-fit: cover; /* Maintain aspect ratio and cover the container */
+      border-radius: 10px;
+    }
+    a {
+      color: #1d72b8;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="description-container">
+      <div class="description">
+        <p style="margin-top: 0; font-size: 18px;">Living Spaces: Bright living room with large windows and a fireplace. Adjacent dining area perfect for family meals.
+        <br><br>
+        Kitchen: Modern kitchen with high-quality appliances, ample counter space, and a walk-in pantry.
+        <br><br>
+        Bedrooms: Three spacious bedrooms, including a master suite with an en-suite bathroom and walk-in closet.
+        <br><br>
+        Bathrooms: Three bathrooms with modern fixtures.
+        <br><br>
+        Living Rooms: Two living rooms for versatile relaxation and entertainment.</p>
+      </div>
+      <div class="details">
+        <a href="https://maps.app.goo.gl/jwmJuqY99XVt4LAS8">Lebanon, Beirut</a>
+      </div>
+      <div class="price">Price: $300,000</div>
+      <button class="buy-button">Buy</button>
+    </div>
+    <div class="images"> 
+      <div class="img-div">
+        <img src="living space in 1980x1080 resolution.png" alt="Modern House Design" class="img1">
+      </div>
+      <div class="img-div">
+        <img src="modern-kitchen-with-walk-in-pantry-1500-scaled.jpg" alt="Modern House Design" class="img1">
+      </div>
+      <div class="img-div">
+        <img src="opal-blog-8.jpg" alt="Modern House Design" class="img1">
+      </div>
+      <div class="img-div">
+        <img src="modern-house-design.avif" alt="Modern House Design" class="img1">
+      </div>
+      <div class="img-div">
+        <img src="TBHC_50_Bridge_Park_Dr_0900.webp" alt="Modern House Design" class="img1">
+      </div>
+      <div class="img-div">
+        <img src="olana-drive-hills-and-grant-img~3571422f085097cb_14-2675-1-3d7769a.jpg" alt="Modern House Design" class="img1">
+      </div>
+    </div>
+  </div>
+</body>
+</html>
