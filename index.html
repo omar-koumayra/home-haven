@@ -647,7 +647,7 @@
         transition: background-color 0.3s, color 0.3s;
     }
 
-    .dark-mode {
+    .light-mode {
         background-color: #ffffff;
         color: #000000;
     }
@@ -656,30 +656,30 @@
 
 
 
-    body.dark-mode .text {
+    body.light-mode .text {
         color: white;
     }
 
-    body.light-mode .text {
+    body.dark-mode .text {
         color: black;
     }
 
-    .light-mode {
+    .dark-mode {
         background-color: #03001C;
         color: #ffffff;
     }
 
 
-    body.light-mode .customize-content p {
+    body.dark-mode .customize-content p {
         color: #bebebe;
     }
 
-    body.light-mode .customize-content H2 {
+    body.dark-mode .customize-content H2 {
         color: #EEEEEE;
     }
 
 
-    body.light-mode .customize-section {
+    body.dark-mode .customize-section {
         background-color: #010038;
 
     }
@@ -688,12 +688,12 @@
         margin-left: 30px;
     }
 
-    body.light-mode .all {
+    body.dark-mode .all {
         box-shadow: 1.5px 1.5px 1px #ffffff;
 
     }
 
-    body.light-mode .properties {
+    body.dark-mode .properties {
         color: #EEEEEE;
     }
 
@@ -823,6 +823,23 @@
     
     line-height: 1.6;
 }
+
+    .listings {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 48px 28px;
+        margin: 210px 24px 80px;
+    }
+
+    .listings .all {
+        margin: 0;
+    }
+
+    .properties {
+        left: 0;
+        text-align: center;
+    }
 </style>
 
 <body>
@@ -864,6 +881,7 @@
         </div>
 
 
+    <div class="listings">
     <div class="all">
         <a href="project3.html">
             <div class="image-container">
@@ -902,7 +920,7 @@
         <div class="dets">
             <div class="locations">
                 <img class="location" src="gps.png">
-                <span class="locationtext">location</span>
+                <span class="locationtext">Beirut, Lebanon</span>
             </div>
             <div class="rooms-container">
                 <div class="rooms">
@@ -1510,6 +1528,7 @@
 
 
 
+    </div>
     <section class="customize-section">
         <div class="customize-container">
             <div class="customize-content">
@@ -1548,8 +1567,8 @@
             </div>
             <div class="contact">
                 <h2>Contact Us</h2>
-                <p>Email: homehaven@realestate.com</p>
-                <p>Phone: +96171777767</p>
+                <p>This is a demo site with made-up listings.</p>
+                <p><a href="enquiry.html" style="color:inherit">Try the enquiry form</a></p>
             </div>
             <ul class="example-2">
                 <li class="icon-content">
